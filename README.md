@@ -2,7 +2,7 @@
 
 A custom tricopter airframe, designed from requirements and validated by test. Every design decision follows the same loop: **requirement → prediction → test → measured result → decision.**
 
-**Why it exists:** my first tricopter frame (3D-printed PLA) never flew. It split along print layer lines at the arm-to-hub joints, and the radio link never worked. I "tested" its flight by using workaround in ardupilot by wiring it to my computer which led to a crash and realization of the structural weak points. This project replaces it with a frame I can analyze, test, and defend with numbers. I have been making use of Claude AI to help me plan and log this project as I work through it.
+**Why it exists:** my first tricopter frame (3D-printed PLA) never achieved stable, controlled flight. I made two attempts, both on a frame that already had a repaired crack. In the first, a wired test at high throttle, it lifted off, lost stability and swung back into the ground, and it cracked again in the same spot. In the second, flown after another repair and on a spare FrSky transmitter and receiver from another aircraft, it crashed and more cracks formed, so I retired it. The frame split along print layer lines at the arm-to-hub joints, and the radio intended for the build never bound to its receiver. This project replaces it with a frame I can analyze, test, and defend with numbers. I have been making use of Claude AI to help me plan and log this project as I work through it.
 
 **Current phase:** 1 — Requirements
 
@@ -19,11 +19,8 @@ A custom tricopter airframe, designed from requirements and validated by test. E
 ## Repo layout
 
 ```
-docs/        requirements, design review, test reports
-build-log/   dated work-session notes
-cad/         STEP exports at design milestones (added in Phase 2)
-analysis/    hand calcs and FEA results (added in Phase 2)
-test/        procedures and raw data (added in Phase 4)
+docs/         requirements, design review, test reports
+build-logs/   dated work-session notes
 ```
 
 ## Hardware carried over from the first build

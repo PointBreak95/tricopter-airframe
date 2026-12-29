@@ -12,7 +12,7 @@ The first frame never achieved stable, controlled flight. The sequence was:
 The cause of the first crack and the cause of the loss of stability have not been established. Both attempts were made on a repaired frame, so the later cracks do not show the strength of an undamaged one.
 
 Problems found in the design:
-- *Structural:** the frame was printed in PLA lying flat, and it split along the layer boundaries at the arm-to-hub joints. The bond between layers is the weakest direction in a printed part. Which load opened the layers has not been established.
+- **Structural:** the frame was printed in PLA lying flat, and it split along the layer boundaries at the arm-to-hub joints. The bond between layers is the weakest direction in a printed part. Which load opened the layers has not been established.
 - **Joints:** the arms were held by friction fits and screws driven straight into plastic. Neither gives a repeatable clamping load, and both loosen under vibration.
 - **Mounting:** the battery and the Pixhawk weren't positively retained, and the battery could shift at some attitudes. That moves the center of gravity in flight.
 - **Radio:** the intended pair, a RadioMaster Pocket (ELRS) and an R88 receiver, never bound. The R88 only speaks FrSky D8/D16 and Futaba SFHSS, so the two were never compatible. This was not a configuration error. Fix: an ELRS receiver connected to the Pixhawk over serial (CRSF).

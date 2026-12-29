@@ -1,6 +1,6 @@
 # tricopter-airframe
 
-A custom tricopter airframe, designed from requirements and validated by test. Every design decision follows the same loop: **requirement → prediction → test → measured result → decision.**
+A custom tricopter airframe, built as a flight test platform. I design it from requirements, predict its weight, strength and flight performance, then test those predictions. The process for each major design decision is **requirement → prediction → test → measured result → decision.**
 
 **Why it exists:** my first tricopter frame (3D-printed PLA) never achieved stable, controlled flight. I made two attempts, both on a frame that already had a repaired crack. In the first, a wired test at high throttle, it lifted off, lost stability and swung back into the ground, and it cracked again in the same spot. In the second, flown after another repair and on a spare FrSky transmitter and receiver from another aircraft, it crashed and more cracks formed, so I retired it. The frame split along print layer lines at the arm-to-hub joints, and the radio intended for the build never bound to its receiver. This project replaces it with a frame I can analyze, test, and defend with numbers. I have been making use of Claude AI to help me plan and log this project as I work through it.
 

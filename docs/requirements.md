@@ -43,11 +43,11 @@ Targets are based on estimates and will be revised as test data comes in.
 
 | ID | Requirement | Target | Rationale | Verification |
 |---|---|---|---|---|
-| R-1 | All-up weight, ready to fly with battery | ≤ 900 g | Allows for GPS, telemetry, wiring and airframe changes. More weight would cut hover time below R-03 | Weigh the complete aircraft |
-| R-2 | Thrust-to-weight ratio at 900 g | ≥ 3:1 (900 g of thrust per motor) | Below this, less thrust is left to correct a tilt, so response slows and a motor can reach its limit | Thrust stand measurement of one motor |
-| R-3 | Hover endurance using 80% of battery capacity | ≥ 8 min | Time for a control check, steady hover, small roll/pitch/yaw inputs, one repeat and landing | Timed hover at takeoff weight |
-| R-4 | Arm-joint strength and stiffness | Holds 3.1 kg at the motor mount for 60 s with no cracks or permanent bend. Tip drop ≤ 2% of arm length at 1.57 kg | Twice the estimated maximum thrust of one motor, to cover uncertain thrust data, print variation and sudden loads. A flexible arm can affect stability | Static load test through the real joint |
-| R-5 | Battery and flight controller retention | Shift ≤ 2 mm under a pull of 1.1 kg (battery) and 0.2 kg (flight controller) in any direction | A shifted battery moves the CG, so some motors work harder in hover and have less thrust for control. A loose flight controller gives bad sensor data | Pull test in each direction, measured with a ruler | 
+| R1 | All-up weight, ready to fly with battery | ≤ 900 g | Allows for GPS, telemetry, wiring and airframe changes. More weight would cut hover time below R3 | Weigh the complete aircraft |
+| R2 | Thrust-to-weight ratio at 900 g | ≥ 3:1 (900 g of thrust per motor) | Below this, less thrust is left to correct a tilt, so response slows and a motor can reach its limit | Thrust stand measurement of one motor |
+| R3 | Hover endurance using 80% of battery capacity | ≥ 8 min | Time for a control check, steady hover, small roll/pitch/yaw inputs, one repeat and landing | Timed hover at takeoff weight |
+| R4 | Arm-joint strength and stiffness | Holds 3.1 kg at the motor mount for 60 s with no cracks or permanent bend. Tip drop ≤ 2% of arm length at 1.57 kg | Twice the estimated maximum thrust of one motor, to cover uncertain thrust data, print variation and sudden loads. A flexible arm can affect stability | Static load test through the real joint |
+| R5 | Battery and flight controller retention | Shift ≤ 2 mm under a pull of 1.1 kg (battery) and 0.2 kg (flight controller) in any direction | A shifted battery moves the CG, so some motors work harder in hover and have less thrust for control. A loose flight controller gives bad sensor data | Pull test in each direction, measured with a ruler | 
 
 ## 4. Risks
 
